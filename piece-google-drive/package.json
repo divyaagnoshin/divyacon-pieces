@@ -1,6 +1,6 @@
 {
   "name": "@divyacon/piece-google-drive",
-  "version": "0.14.2",
+  "version": "0.14.3",
   "description": "DivyaCon google-drive connector",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -39,7 +39,7 @@
   },
   "license": "MIT",
   "agnocon": {
-    "originVersion": "0.14.2"
+    "originVersion": "0.14.3"
   },
   "publishConfig": {
     "access": "public",
