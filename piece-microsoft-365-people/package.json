@@ -1,6 +1,6 @@
 {
   "name": "@divyacon/piece-microsoft-365-people",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "DivyaCon microsoft-365-people connector",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -36,7 +36,7 @@
   },
   "license": "MIT",
   "agnocon": {
-    "originVersion": "0.3.4"
+    "originVersion": "0.3.5"
   },
   "publishConfig": {
     "access": "public",

@@ -1,6 +1,6 @@
 {
   "name": "@divyacon/piece-gmail",
-  "version": "0.19.6",
+  "version": "0.19.7",
   "description": "DivyaCon Gmail connector",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -43,7 +43,7 @@
   },
   "license": "MIT",
   "agnocon": {
-    "originVersion": "0.19.6"
+    "originVersion": "0.19.7"
   },
   "publishConfig": {
     "access": "public",
