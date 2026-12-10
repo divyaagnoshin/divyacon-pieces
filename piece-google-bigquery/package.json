@@ -1,6 +1,6 @@
 {
   "name": "@divyacon/piece-google-bigquery",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "DivyaCon google-bigquery connector",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -34,7 +34,7 @@
   },
   "license": "MIT",
   "agnocon": {
-    "originVersion": "0.1.5"
+    "originVersion": "0.1.6"
   },
   "publishConfig": {
     "access": "public",

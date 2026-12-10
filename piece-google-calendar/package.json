@@ -1,6 +1,6 @@
 {
   "name": "@divyacon/piece-google-calendar",
-  "version": "0.14.3",
+  "version": "0.14.4",
   "description": "DivyaCon google-calendar connector",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -36,7 +36,7 @@
   },
   "license": "MIT",
   "agnocon": {
-    "originVersion": "0.14.3"
+    "originVersion": "0.14.4"
   },
   "publishConfig": {
     "access": "public",
