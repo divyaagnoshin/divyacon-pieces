@@ -1,6 +1,6 @@
 {
   "name": "@divyacon/piece-google-cloud-storage",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "DivyaCon google-cloud-storage connector",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -33,7 +33,7 @@
   },
   "license": "MIT",
   "agnocon": {
-    "originVersion": "0.2.1"
+    "originVersion": "0.2.2"
   },
   "publishConfig": {
     "access": "public",
